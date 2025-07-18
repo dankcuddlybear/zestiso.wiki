@@ -18,6 +18,8 @@ Alternatively, run the following commands in the terminal:
 
 (Replace <PACKAGES> with the package or packages that are giving you problems. Multiple packages should be seperated with a space.)
 
+You should NOT power off or reboot your device until this process is complete.
+
 It is recommended to perform a full software update after that.
 
 # KDE Plasma specific troubleshooting
