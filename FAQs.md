@@ -2,6 +2,9 @@
 ## How can I install a different desktop environment?
 There is no need to reinstall Linux. See [https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment](https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment) for instructions.
 
+
+![](https://github.com/dankcuddlybear/zestiso/blob/7ec7d9d0c8dab2cd79625341b35cb09fe4f04738/media/no-swer.png)
+
 # KDE Plasma Specific FAQs
 ## How do I enable/disable automatic switching of dark and light themes?
 To enable, go to Applications > System > System Settings. Then, scroll down and click "Autostart". Click "Add new", then "Application", then select Utilities > Koi, then click "OK". (This is enabled by default).
