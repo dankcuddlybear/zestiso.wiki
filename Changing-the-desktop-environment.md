@@ -4,8 +4,8 @@ You may have installed Linux with a certain desktop environment, but now you wan
 ## Install KDE Plasma or XFCE (officially supported)
 Go to Applications > System > Add/Remove Software. In the left panel, click "Repositories", then "ZestISO". Scroll down and select either "bundle-kde" (for KDE Plasma) or "bundle-xfce" (for XFCE). Click install, then click "Apply" in the bottom panel.
 
-Alternatively, open the terminal and run one of the following commands for the desktop environment you want to install:
-`sudo pacman -Syu bundle-kde` (for KDE Plasma)
+Alternatively, open the terminal and run one of the following commands for the desktop environment you want to install:  
+`sudo pacman -Syu bundle-kde` (for KDE Plasma)  
 `sudo pacman -Syu bundle-xfce` (for XFCE)
 
 ## Install other desktop environment
