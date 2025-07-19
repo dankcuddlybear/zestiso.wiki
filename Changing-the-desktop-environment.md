@@ -38,3 +38,11 @@ Go to Applications > System > Add/Remove Software. In the left panel, click "Rep
 We recommend you delete settings files for your old desktop environment, to free up disk space and prevent issues. These are typically stored in $HOME/.config and $HOME/.local/share - you will need to enable hidden files in your file manager. Don't delete these folders as you will also lose settings and data for other applications, instead delete subfolders and files individually.
 
 If you uninstalled your old desktop environment, it's likely that you uninstalled your old file manager too. So you'll need to use your new file manager instead.
+
+You may also use the terminal (use `ls -A` to list files and folders, including hidden ones):  
+`cd $HOME/.config
+ls -A
+rm -rf <FILES FOLDERS>
+cd $HOME/.local/share
+ls -A
+rm -rf <FILES FOLDERS>`
