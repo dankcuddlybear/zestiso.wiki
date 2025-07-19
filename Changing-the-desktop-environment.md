@@ -21,4 +21,9 @@ Please note: Only one display manager may be enabled at any one time, having mor
 Visit [https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments](https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments). Click on the Arch Wiki page for that desktop environment and follow the installation instructions.
 
 ## Uninstall old desktop environment (optional, but recommended)
-Go to Applications > System > Add/Remove Software. In the top bar, click "Installed", then scroll down until you find your currently installed desktop environment.
+Go to Applications > System > Add/Remove Software. In the left panel, click "Repositories", then "ZestISO". Scroll down and select either "bundle-kde" (for KDE Plasma) or "bundle-xfce" (for XFCE). Click remove, then click "Apply" in the bottom panel.
+
+## Delete settings files for old desktop environment (optional, but recommended if uninstalling old desktop environment)
+We recommend you delete settings files for your old desktop environment, to free up disk space and prevent issues. These are typically stored in $HOME/.config and $HOME/.local/share - you will need to enable hidden files in your file manager. Don't delete these folders as you will also lose settings and data for other applications, instead delete subfolders and files individually.
+
+If you uninstalled your old desktop environment, it's likely that you uninstalled your old file manager too. So you'll need to use your new file manager instead.
