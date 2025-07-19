@@ -1,6 +1,6 @@
 # Troubleshooting (gaming)
 ## I'm having issues with a certain game
-See https://appdb.winehq.org to see if your game is supported, and what steps are required to make it work. Try playing the game on Windows if possible. If that also doesn't work, you likely have a bad copy of the game files.
+See https://appdb.winehq.org to see if your game is supported, and what steps are required to make it work. Try playing the game on Windows if possible. If that also doesn't work, you likely have a bad copy of the game files. Try re-downloading the game, or download it from a different source.
 
 ## My bluetooth controller has issues connecting
 Bluetooth controllers aren't well supported on Linux. You should instead get a controller with a dedicated USB dongle, such as an Xbox One/Xbox Series controller or 8BitDo 2.4G controller.  
