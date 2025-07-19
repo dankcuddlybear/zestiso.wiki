@@ -1,4 +1,6 @@
 # Frequently asked questions (FAQs)
+## How can I install a different desktop environment?
+There is no need to reinstall Linux. See [https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment](https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment) for instructions.
 
 # KDE Plasma Specific FAQs
 ## How do I enable/disable automatic switching of dark and light themes?
