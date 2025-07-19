@@ -8,6 +8,17 @@ Alternatively, open the terminal and run one of the following commands for the d
 `sudo pacman -Syu bundle-kde` (for KDE Plasma)  
 `sudo pacman -Syu bundle-xfce` (for XFCE)
 
+By default, XFCE includes no applications except a file manager (which is required for XFCE to work properly), and KDE Plasma includes no applications at all. You should also install some basic applications, like a file manager, web browser (such as `firefox`) and terminal emulator.
+
+KDE Plasma:  
+`dolphin` (file manager)  
+`konsole` (terminal)  
+
+XFCE:  
+`xfce4-terminal` (terminal)  
+
+Install these packages in "Add/Remove Software", or install them with the terminal command `sudo pacman -Syu <PACKAGES>`.
+
 When you install your new desktop environment, it will automatically change your old display manager (the login screen) to whichever the newly installed desktop environment uses. If you want to keep your old display manager, open a terminal and run the following commands:  
 `sudo rm -f /etc/systemd/system/display-manager.service` (this will disable the current display manager)  
 then:  
