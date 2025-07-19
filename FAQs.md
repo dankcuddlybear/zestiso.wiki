@@ -2,11 +2,6 @@
 ## How can I install a different desktop environment?
 There is no need to reinstall Linux. See [https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment](https://github.com/dankcuddlybear/zestiso/wiki/Changing-the-desktop-environment) for instructions.
 
-## Why is /usr/src restricted to admins (wheel members) only?
-Because some of the source code contains naughty words which may not be suitable for children. Therefore it is restricted in the interest of being a family friendly distro. To restore default permissions, run these commands in the terminal:  
-`sudo chown root:root /usr/src`  
-`sudo chmod 755 /usr/src`
-
 ![](https://github.com/dankcuddlybear/zestiso/blob/23b032708e92e2fefb2e3af4ed5ea597befab959/media/no-swer.png)
 
 # KDE Plasma Specific FAQs
