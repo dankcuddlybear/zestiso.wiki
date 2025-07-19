@@ -1,5 +1,5 @@
-# Troubleshooting
-This article is incomplete.
+# Troubleshooting (general)
+For gaming related issues, see [https://github.com/dankcuddlybear/zestiso/wiki/Troubleshooting-(gaming)](https://github.com/dankcuddlybear/zestiso/wiki/Troubleshooting-(gaming))
 
 ## When I try and update installed software packages, I get an error message about invalid or corrupted database/package/PGP signature
 Go to Applications > System > Keyring updater or run the following command in the terminal:
